@@ -11,6 +11,7 @@ public final class Mathf{
     public static final float PI = 3.1415927f, pi = PI, halfPi = PI/2;
     public static final float PI2 = PI * 2;
     public static final float E = 2.7182818f;
+    public static final float PHI = 2.61803398875f, invPHI = 1 / PHI;
     public static final float sqrt2 = Mathf.sqrt(2f);
     public static final float sqrt3 = Mathf.sqrt(3f);
     /** multiply by this to convert from radians to degrees */
