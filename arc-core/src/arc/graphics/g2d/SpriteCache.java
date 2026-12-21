@@ -126,9 +126,9 @@ public class SpriteCache implements Disposable{
         + "   gl_Position =  u_projectionViewMatrix * " + Shader.positionAttribute + ";\n" //
         + "}\n";
         String fragmentShader =
-          "varying vec4 v_color;\n" //
-        + "varying vec2 v_texCoords;\n" //
-        + "uniform sampler2D u_texture;\n" //
+          "varying lowp vec4 v_color;\n" //
+        + "varying highp vec2 v_texCoords;\n" //
+        + "uniform highp sampler2D u_texture;\n" //
         + "void main(){\n" //
         + "  gl_FragColor = v_color * texture2D(u_texture, v_texCoords);\n" //
         + "}";
